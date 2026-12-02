@@ -26,3 +26,5 @@ cat /etc/hosts | while read -r ip name rest; do
 		verify "$ip" "$name" "$dns"
     	fi
 done
+
+# forked by matei
